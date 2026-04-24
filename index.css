@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --team-blue: #1e293b; /* Deep slate/blue from screenshots */
+  --accent-blue: #0ea5e9; /* Bright blue for headers/buttons */
+  --bg-light: #f0f9ff; /* Very light blue background */
+}
+
+body {
+  background-color: var(--bg-light);
+  color: #1f2937;
+  font-family: var(--font-sans);
+}
